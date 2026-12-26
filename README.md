@@ -41,7 +41,7 @@ For `.webp` images you may also need your distro's `webp-pixbuf-loader` package.
 ## Installation
 
 ```bash
-git clone https://github.com/karanrajverma3339/wall-deck.git ~/walldeck
+git clone https://github.com/karanrajverma3339/walldeck.git ~/walldeck
 mkdir -p ~/Pictures/Wallpapers
 ```
 
